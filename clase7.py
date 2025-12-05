@@ -1,1 +1,50 @@
-#Hola practicando
+# feedback
+# variables estructuradas
+
+
+#Listas ["Cesar",7,450.2]
+# puede obtener info por posiciones [ordenadas]
+#puede cambiar la info [mutables]
+
+
+#tuplas ("Cesar",7,450.2) ordenadas pero no mutables
+#set conjuntos {"Cesar",7,450.2} mutables pero no ordenadas , no permite elementos repetidos y simula operaciones matematicas
+#se puede pasar entre estos tipos de datos
+
+#diccionario
+# ordenado por medio de keys o llave
+# mutable modificado
+# se escribe {}
+usuario={
+    "nombre" : "Cesar",
+    "edad" : 28
+}
+print(usuario["nombre"])
+
+# variable estructurada
+personas = [
+    {"nombre" : "Cesar",
+    "edad" : 28},
+    {"nombre" : "Xavier",
+    "edad" : 28}
+]
+
+#mostrar por consola solo los nombres de las personas
+print(personas)
+#iterar que es trabajar con cada elemento a la vez
+for persona in personas:
+    print(persona['nombre'])
+
+# Ejemplo 2
+"""teniando la lista de diccionarios:
+pida al usuario el ingrese de un codigo y borre de la lista dicho elemento.
+"""
+productos=[{
+    "id":1,
+    "nombre":"lapiz"
+    },
+    {
+    "id":2,
+    "nombre":"cuadernos"
+    }
+]
