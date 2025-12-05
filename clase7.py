@@ -35,16 +35,38 @@ print(personas)
 for persona in personas:
     print(persona['nombre'])
 
-# Ejemplo 2
+# Ejemplo 2####################################################################################################
 """teniando la lista de diccionarios:
 pida al usuario el ingrese de un codigo y borre de la lista dicho elemento.
 """
 productos=[{
     "id":1,
     "nombre":"lapiz"
-    },
-    {
+},
+{
     "id":2,
     "nombre":"cuadernos"
     }
 ]
+
+id = int(input("ingresa el id a eliminar: "))
+for elemento in productos:
+    if elemento ['id'] == id:
+        productos.remove(elemento)
+        print("elemento eliminado")
+print(productos)        
+
+
+# pedir al usuario crea un elemento a la lista de productos
+id = int(input("ingrese el id: "))
+nombre= input("ingrese el nombre: ")
+
+#primero crear el diccionario al mnuevo elemento
+nuevo_elemento = {
+    'id': id,
+    'nombre': nombre
+}
+
+#Agregar el diccionario a la lista de productos
+productos.append(nuevo_elemento)
+print(productos)
